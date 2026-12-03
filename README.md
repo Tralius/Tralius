@@ -26,8 +26,6 @@ My goal is simple to say and hard to do: make **non-invasive BCI a reliable, use
 
 Before Padova I spent eight years in Munich: B.Sc. and M.Sc. in Computer Science at **TUM** (major *Digital Health & Biology*), and I was co-team lead and board member of the **neuroTUM** BCI team. I'm still its advisor today.
 
-I like to call myself a **manifold explorer**. EEG covariance matrices live on a curved space, not a flat one, so I spend my days looking for the right distances and shortest paths across it.
-
 > **currently:** longitudinal motor-imagery BCI · Riemannian methods for EEG · open, reproducible research code
 
 <br/>
